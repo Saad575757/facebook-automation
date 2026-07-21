@@ -1,3 +1,6 @@
-2026/07/21-07:10:22.064 63b8 Reusing MANIFEST C:\Users\G902\facebook-automation\prototype\storage\session\Default\Local Storage\leveldb/MANIFEST-000001
-2026/07/21-07:10:22.086 63b8 Recovering log #3
-2026/07/21-07:10:22.091 63b8 Reusing old log C:\Users\G902\facebook-automation\prototype\storage\session\Default\Local Storage\leveldb/000003.log 
+2026/07/21-07:25:32.549 3e78 Reusing MANIFEST C:\Users\G902\facebook-automation\prototype\storage\session\Default\Local Storage\leveldb/MANIFEST-000001
+2026/07/21-07:25:32.558 3e78 Recovering log #3
+2026/07/21-07:25:32.561 3e78 Reusing old log C:\Users\G902\facebook-automation\prototype\storage\session\Default\Local Storage\leveldb/000003.log 
+2026/07/21-07:32:33.244 3674 Level-0 table #5: started
+2026/07/21-07:32:33.264 3674 Level-0 table #5: 16413 bytes OK
+2026/07/21-07:32:33.271 3674 Delete type=0 #3

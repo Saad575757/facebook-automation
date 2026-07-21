@@ -1,0 +1,6 @@
+2026/07/21-07:25:33.843 7fd0 Reusing MANIFEST C:\Users\G902\facebook-automation\prototype\storage\session\Default\IndexedDB\https_www.facebook.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/07/21-07:25:33.843 7fd0 Recovering log #3
+2026/07/21-07:25:33.863 7fd0 Reusing old log C:\Users\G902\facebook-automation\prototype\storage\session\Default\IndexedDB\https_www.facebook.com_0.indexeddb.leveldb/000003.log 
+2026/07/21-07:33:04.757 7fd0 Level-0 table #5: started
+2026/07/21-07:33:04.856 7fd0 Level-0 table #5: 1507250 bytes OK
+2026/07/21-07:33:04.866 7fd0 Delete type=0 #3
