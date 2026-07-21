@@ -1,0 +1,19 @@
+{
+  "name": "facebook-automation-prototype",
+  "version": "1.0.0",
+  "description": "Facebook group monitoring and automation prototype using Playwright",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "login": "node src/login-manual.js",
+    "login-auto": "node src/login.js",
+    "test": "node src/index.js --dry-run"
+  },
+  "dependencies": {
+    "playwright": "^1.45.0",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
